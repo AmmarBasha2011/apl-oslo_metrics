@@ -1,0 +1,20 @@
+{
+  "name": "oslo_metrics",
+  "package": "oslo.metrics",
+  "version": "1.0.0",
+  "title": "مكتبة oslo_metrics — مكتبة oslo_metrics للغة APL للغة APL",
+  "description": "مكتبة oslo_metrics للغة APL. كلمات عربية للغة APL تلف حزمة oslo_metrics.",
+  "entry": "oslo_metrics_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "oslo.metrics"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "oslo_metrics"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-oslo_metrics"
+}
