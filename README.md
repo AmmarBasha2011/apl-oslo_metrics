@@ -1,3 +1,5 @@
+Last updated: 2026-12-05
+
 # مكتبة oslo_metrics للغة APL
 
 مكتبة oslo_metrics للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `oslo_metrics`.
